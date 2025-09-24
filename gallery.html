@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Texture Symphony</title>
+    <link href="https://fonts.googleapis.com/css2?family=Autography&family=Centaur:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="gallery.css">
+        
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="assets/font4.png" alt="Logo" class="navbar-logo">
+            
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="connect.html" class="active">Connect</a>
+                <a href="artist.html" class ="active">Artist</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Gallery items will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="artModal">
+        <div class="modal-content">
+            <div class="modal-left">
+                <div class="modal-controls">
+                    <button class="control-btn maximize-btn" onclick="openFullscreen()">⛶</button>
+                </div>
+                <img class="modal-image" id="modalImage" src="" alt="">
+                <button class="nav-arrows prev-arrow" onclick="previousImage()">‹</button>
+                <button class="nav-arrows next-arrow" onclick="nextImage()">›</button>
+            </div>
+            <div class="modal-right">
+                <button class="close-btn" onclick="closeModal()">×</button>
+                <h2 class="modal-title" id="modalTitle">THE CLEARING</h2>
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Dimensions: </span>
+                        <span class="detail-value" id="modalDimensions">70 x 50cm</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Style: </span>
+                        <span class="detail-value" id="modalStyle">Contemporary Realism</span>
+                    </div>
+                </div>
+                <div class="contact-section">
+                    <a href="connect.html" class="get-in-touch-btn">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Modal -->
+    <div class="fullscreen-modal" id="fullscreenModal">
+        <div class="fullscreen-content">
+            <div class="fullscreen-controls">
+                <button class="control-btn" onclick="closeFullscreen()">⛶</button>
+            </div>
+            <img class="fullscreen-image" id="fullscreenImage" src="" alt="">
+            <button class="fullscreen-nav fullscreen-prev" onclick="previousImageFullscreen()">‹</button>
+            <button class="fullscreen-nav fullscreen-next" onclick="nextImageFullscreen()">›</button>
+            <button class="fullscreen-close" onclick="closeFullscreen()">×</button>
+        </div>
+    </div>
+   <script src="gallery.js"></script> 
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect - Texture Symphony</title>
+    <link href="https://fonts.googleapis.com/css2?family=Autography&family=Centaur:ital,wght@0,400;1,400&family=Myriad+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="connect.css">
+    <script type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+    (function(){
+    emailjs.init({
+    publicKey: "GQ5z-6bNUDHW1Srik",
+    });
+    })();
+    </script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="assets/font4.png" alt="Logo" class="navbar-logo">
+            
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="connect.html" class="active">Connect</a>
+                <a href="artist.html" class ="active">Artist</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Connect Section -->
+    <section class="connect-section">
+        <div class="connect-container">
+            <!-- Left Side - Artist Image -->
+            <div class="connect-left">
+                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800&h=600&fit=crop" alt="Artist drawing" class="artist-image">
+            </div>
+
+            <!-- Right Side - Contact Form -->
+            <div class="connect-right">
+                <h1 class="connect-title">Let's Connect</h1>
+                <p class="connect-description">
+                    Whether you're interested in commissioning a piece, purchasing existing artwork, or simply want to discuss art, I'd love to hear from you. Every conversation begins with a single connection.
+                </p>
+
+                <div class="contact-form">
+                    <div class="success-message" id="successMessage">
+                        Thank you for your message! I'll get back to you soon.
+                    </div>
+
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project, inquiry, or just say hello..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" onclick ="sendMail()"class="submit-btn">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="connect.js"></script>
+</body>
+</html>
